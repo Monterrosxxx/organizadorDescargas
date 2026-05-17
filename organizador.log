@@ -1,0 +1,540 @@
+17/05/2026 08:33:05  [INFO    ]  ============================================================
+17/05/2026 08:33:05  [INFO    ]  Inicio del organizador de Descargas
+17/05/2026 08:33:05  [INFO    ]  Modo            : SIMULACION (dry-run)
+17/05/2026 08:33:05  [INFO    ]  Origen          : M:\PC\Descargas
+17/05/2026 08:33:05  [INFO    ]  Destino         : M:\PC\Escritorio
+17/05/2026 08:33:05  [INFO    ]  ============================================================
+17/05/2026 08:33:05  [INFO    ]  Archivos encontrados en Descargas: 135
+17/05/2026 08:33:05  [INFO    ]  ------------------------------------------------------------
+17/05/2026 08:33:05  [INFO    ]  Verificacion de categorias:
+17/05/2026 08:33:05  [INFO    ]    No se encontro ninguna extension para 'Audio', la carpeta NO se creara.
+17/05/2026 08:33:05  [INFO    ]    No se encontro ninguna extension para 'Fuentes', la carpeta NO se creara.
+17/05/2026 08:33:05  [INFO    ]  ------------------------------------------------------------
+17/05/2026 08:33:05  [INFO    ]  Procesando categoria 'Codigo': 7 archivo(s)
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: Codigo
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  AppNavigator.js  ->  carpeta Codigo
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  AppNavigator_1.js  ->  carpeta Codigo
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  organizador_escritorio.py  ->  carpeta Codigo
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  ReporteConsolidadoController.js  ->  carpeta Codigo
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  ReportesController.js  ->  carpeta Codigo
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  ReportesController_1.js  ->  carpeta Codigo
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  ReportesPlanillaSemanalController.js  ->  carpeta Codigo
+17/05/2026 08:33:05  [INFO    ]  Procesando categoria 'Comprimidos': 3 archivo(s)
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: Comprimidos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  all-in-one-wp-migration.6.77.zip  ->  carpeta Comprimidos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  extrae esta onda en mods.rar  ->  carpeta Comprimidos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  mods.rar  ->  carpeta Comprimidos
+17/05/2026 08:33:05  [INFO    ]  Procesando categoria 'Documentos': 55 archivo(s)
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  2A General cuarto  periodo(Informatica entregada).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  2A ITSI MODULO 2.5  Gestión de la seguridad informática entregado.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  2A ITSI MODULO 2.8  Proyecto(Entregada).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  2B General cuarto periodo  Informatica entregada ).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  4 Guía Aplicaciones de Análisis de Datos para la Toma de Decisiones.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  7feb.docx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  7th GRADE HOMEWORK FEBRUARY 2026-.docx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Actas_de_Notas_2o _ITSI_Seccion_A_2023.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  ASISTENCIA  2do.TECNICOS 2025.xls  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  BOLETA 2DO GENERAL.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Boletas de Notas_2-A ITSI    2024 (1).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Boletas de Notas_2-A ITSI    2024.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  calendario adscritos 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  CONDUCTA DE 2B GENERAL 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  CUADROS CON FORMULA 2º GRAL 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  curri.docx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Educación Cristiana II ciclo.docx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  ESCRITO SOLICITANDO REPROGRAMACION POR INCAPACIDAD DEL ISSS REF 75-197CF-25(8).docx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  FEBRERO 7° I.docx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  FEBRERO 7°.docx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  HORARIO   POR DOCENTE 2026-3.docx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  INCAPACIDAD 2026 (1).docx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  INCAPACIDAD 2026.docx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  IV PERIODO 29_10_2025 _Notas 2 años  Halitacion Laboral Astrid Escamilla (3).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  IV PERIODO_ NOVIEMBRE_Nota de conducta de 2 C General.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  LISTADOS MATRICULA 3o. 2025 (1).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  LISTADOS MATRICULA 3o. 2025 (2).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  LISTADOS MATRICULA 3o. 2025 (3).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  LISTADOS MATRICULA 3o. 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  logo colegio pablo de tarso.docx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Normalización.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General (1).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General (2).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General (3).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General (4).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General (5).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General (6).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General (7).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Notas 2 aÃ±os Halitacion Laboral Edwin Cruz (1).xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Notas 2 aÃ±os Halitacion Laboral Edwin Cruz.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  package HealthSync.healthsync steps.txt  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Presentación VALERIA (1).pptx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Presentación VALERIA (2).pptx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Presentación VALERIA (3).pptx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Presentación VALERIA (4).pptx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Presentación VALERIA.pptx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  RO_Per2_3.°año_BeatrizB_CésarO-GUÍA DIDÁCTICA 1.docx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  SERVICIO SOCIAL ESTUDIANTIL.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  servicioSocial.csv  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Sexto Grado HOMEWORK FORMAT.docx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Sociales 6°.docx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  UNIFORMES 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  UNIFORMES COMPLETOS 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  VALERIA ALESSANDRA MONTERROSA JORGE.docx  ->  carpeta Documentos
+17/05/2026 08:33:05  [INFO    ]  Procesando categoria 'Imagenes': 4 archivo(s)
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: Imagenes
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  categoriaFN.jpg  ->  carpeta Imagenes
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  materialTA.jpg  ->  carpeta Imagenes
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  productoFA.jpg  ->  carpeta Imagenes
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  xd.jpg  ->  carpeta Imagenes
+17/05/2026 08:33:05  [INFO    ]  Procesando categoria 'Otros': 17 archivo(s)
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  desktop.ini  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  env  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  env (1)  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  env (10)  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  env (11)  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  env (12)  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  env (13)  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  env (2)  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  env (3)  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  env (4)  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  env (5)  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  env (6)  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  env (7)  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  env (8)  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  env (9)  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  evaluacionMonterrosa.pkt  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  localhost-expo20202420healthsync-wordpress-20240927-221701-97nvpk.wpress  ->  carpeta Otros
+17/05/2026 08:33:05  [INFO    ]  Procesando categoria 'PDFs': 47 archivo(s)
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  5683827 (1).pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  5683827.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  69ffe6c70b839_descargar_constancia_1261772513790 (1).pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  69ffe6c70b839_descargar_constancia_1261772513790 (2).pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  69ffe6c70b839_descargar_constancia_1261772513790 (3).pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  69ffe6c70b839_descargar_constancia_1261772513790.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  6a023dc15d1cf_antecedete_penal_2045112 (1).pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  6a023dc15d1cf_antecedete_penal_2045112.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  6feb.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  6° Lectura semana uno.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Actividad ciencias Febrero 6°.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Actividad mes Febrero 7°.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Actividad remedial 1A f (1).pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Actividad remedial 1A f.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Actividades 6°.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  actividades marzo  SEXTO.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Activité mensuel de février.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  App CRUD.docx.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  CamScanner 08-08-2024 16.50 (1).pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  CamScanner 08-08-2024 16.50 (2).pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  CamScanner 08-08-2024 16.50.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  certificado-56c72fb1-90f3-490b-805d-d798a5261790-3f464a70-01a9-4747-8c85-8218ac2f19cf.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Ciencias 28 de 35.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  COSTANCIA ANTECEDENTES PENALES APOSTILLADA.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  COTIDIANA 1 9.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  curri.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Defensa del 30 - HealthSync.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  descargar_constancia_1261772513790.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  document (1).pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  document (2).pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  document.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Documento Katia.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  ESCRITO SOLICITANDO REPROGRAMACION POR INCAPACIDAD DEL ISSS REF 75-197CF-25(10).pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  ESCRITO SOLICITANDO REPROGRAMACION POR INCAPACIDAD DEL ISSS REF 75-197CF-25.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  ESCRITO SOLICITANDO REPROGRAMACION POR INCAPACIDAD DEL ISSS.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  ESCRITO SOLICITANDO REPROGRAMACION POR INCAPACIDAD ISSS REF 76-PA197-25 (6).pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Ficha_Ingreso_24 .pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Lab3- P3- 3°- Métodos de conservación de alimentos.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  PF-CCNN-2°.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  rpt-incapacidad-1.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Rubrica - Defensa 51.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Rubrica .pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Sexto Grado.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  SOLICITANDO REPROGRAMACION REF 102 PG240CF 25 (1).pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  SOLICITANDO REPROGRAMACION REF 102 PG240CF 25.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  Subneteo mascara variable.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  UNIFORMES 2025.pdf  ->  carpeta PDFs
+17/05/2026 08:33:05  [INFO    ]  Procesando categoria 'Programas': 1 archivo(s)
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: Programas
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  xampp-windows-x64-8.0.30-0-VS16-installer.exe  ->  carpeta Programas
+17/05/2026 08:33:05  [INFO    ]  Procesando categoria 'Videos': 1 archivo(s)
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: Videos
+17/05/2026 08:33:05  [INFO    ]    [SIMULACION]  como cuidar flores.mp4  ->  carpeta Videos
+17/05/2026 08:33:05  [INFO    ]  ============================================================
+17/05/2026 08:33:05  [INFO    ]  RESUMEN DE LA ORGANIZACION
+17/05/2026 08:33:05  [INFO    ]  ============================================================
+17/05/2026 08:33:05  [INFO    ]    Codigo           7 archivo(s)
+17/05/2026 08:33:05  [INFO    ]    Comprimidos      3 archivo(s)
+17/05/2026 08:33:05  [INFO    ]    Documentos       55 archivo(s)
+17/05/2026 08:33:05  [INFO    ]    Imagenes         4 archivo(s)
+17/05/2026 08:33:05  [INFO    ]    Otros            17 archivo(s)
+17/05/2026 08:33:05  [INFO    ]    PDFs             47 archivo(s)
+17/05/2026 08:33:05  [INFO    ]    Programas        1 archivo(s)
+17/05/2026 08:33:05  [INFO    ]    Videos           1 archivo(s)
+17/05/2026 08:33:05  [INFO    ]  ------------------------------------------------------------
+17/05/2026 08:33:05  [INFO    ]  Total movidos    : 135 archivo(s)
+17/05/2026 08:33:05  [INFO    ]  Errores          : 0
+17/05/2026 08:33:05  [INFO    ]  ============================================================
+17/05/2026 08:33:05  [INFO    ]  Organizacion simulada. Log guardado en: M:\PC\Escritorio\Organizador archivos\organizador.log
+17/05/2026 08:33:05  [INFO    ]  ============================================================
+17/05/2026 08:34:23  [INFO    ]  ============================================================
+17/05/2026 08:34:23  [INFO    ]  Inicio del organizador de Descargas
+17/05/2026 08:34:23  [INFO    ]  Modo            : SIMULACION (dry-run)
+17/05/2026 08:34:23  [INFO    ]  Origen          : M:\PC\Descargas
+17/05/2026 08:34:23  [INFO    ]  Destino         : M:\PC\Escritorio
+17/05/2026 08:34:23  [INFO    ]  ============================================================
+17/05/2026 08:34:23  [INFO    ]  Archivos encontrados en Descargas: 135
+17/05/2026 08:34:23  [INFO    ]  ------------------------------------------------------------
+17/05/2026 08:34:23  [INFO    ]  Verificacion de categorias:
+17/05/2026 08:34:23  [INFO    ]    No se encontro ninguna extension para 'Audio', la carpeta NO se creara.
+17/05/2026 08:34:23  [INFO    ]    No se encontro ninguna extension para 'Fuentes', la carpeta NO se creara.
+17/05/2026 08:34:23  [INFO    ]  ------------------------------------------------------------
+17/05/2026 08:34:23  [INFO    ]  Procesando categoria 'Codigo': 7 archivo(s)
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: Codigo
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  AppNavigator.js  ->  carpeta Codigo
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  AppNavigator_1.js  ->  carpeta Codigo
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  organizador_escritorio.py  ->  carpeta Codigo
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  ReporteConsolidadoController.js  ->  carpeta Codigo
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  ReportesController.js  ->  carpeta Codigo
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  ReportesController_1.js  ->  carpeta Codigo
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  ReportesPlanillaSemanalController.js  ->  carpeta Codigo
+17/05/2026 08:34:23  [INFO    ]  Procesando categoria 'Comprimidos': 3 archivo(s)
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: Comprimidos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  all-in-one-wp-migration.6.77.zip  ->  carpeta Comprimidos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  extrae esta onda en mods.rar  ->  carpeta Comprimidos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  mods.rar  ->  carpeta Comprimidos
+17/05/2026 08:34:23  [INFO    ]  Procesando categoria 'Documentos': 55 archivo(s)
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  2A General cuarto  periodo(Informatica entregada).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  2A ITSI MODULO 2.5  Gestión de la seguridad informática entregado.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  2A ITSI MODULO 2.8  Proyecto(Entregada).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  2B General cuarto periodo  Informatica entregada ).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  4 Guía Aplicaciones de Análisis de Datos para la Toma de Decisiones.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  7feb.docx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  7th GRADE HOMEWORK FEBRUARY 2026-.docx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Actas_de_Notas_2o _ITSI_Seccion_A_2023.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  ASISTENCIA  2do.TECNICOS 2025.xls  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  BOLETA 2DO GENERAL.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Boletas de Notas_2-A ITSI    2024 (1).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Boletas de Notas_2-A ITSI    2024.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  calendario adscritos 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  CONDUCTA DE 2B GENERAL 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  CUADROS CON FORMULA 2º GRAL 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  curri.docx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Educación Cristiana II ciclo.docx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  ESCRITO SOLICITANDO REPROGRAMACION POR INCAPACIDAD DEL ISSS REF 75-197CF-25(8).docx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  FEBRERO 7° I.docx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  FEBRERO 7°.docx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  HORARIO   POR DOCENTE 2026-3.docx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  INCAPACIDAD 2026 (1).docx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  INCAPACIDAD 2026.docx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  IV PERIODO 29_10_2025 _Notas 2 años  Halitacion Laboral Astrid Escamilla (3).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  IV PERIODO_ NOVIEMBRE_Nota de conducta de 2 C General.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  LISTADOS MATRICULA 3o. 2025 (1).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  LISTADOS MATRICULA 3o. 2025 (2).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  LISTADOS MATRICULA 3o. 2025 (3).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  LISTADOS MATRICULA 3o. 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  logo colegio pablo de tarso.docx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Normalización.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General (1).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General (2).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General (3).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General (4).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General (5).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General (6).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General (7).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Nota de conducta de 2 C General.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Notas 2 aÃ±os Halitacion Laboral Edwin Cruz (1).xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Notas 2 aÃ±os Halitacion Laboral Edwin Cruz.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  package HealthSync.healthsync steps.txt  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Presentación VALERIA (1).pptx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Presentación VALERIA (2).pptx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Presentación VALERIA (3).pptx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Presentación VALERIA (4).pptx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Presentación VALERIA.pptx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  RO_Per2_3.°año_BeatrizB_CésarO-GUÍA DIDÁCTICA 1.docx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  SERVICIO SOCIAL ESTUDIANTIL.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  servicioSocial.csv  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Sexto Grado HOMEWORK FORMAT.docx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Sociales 6°.docx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  UNIFORMES 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  UNIFORMES COMPLETOS 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  VALERIA ALESSANDRA MONTERROSA JORGE.docx  ->  carpeta Documentos
+17/05/2026 08:34:23  [INFO    ]  Procesando categoria 'Imagenes': 4 archivo(s)
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: Imagenes
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  categoriaFN.jpg  ->  carpeta Imagenes
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  materialTA.jpg  ->  carpeta Imagenes
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  productoFA.jpg  ->  carpeta Imagenes
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  xd.jpg  ->  carpeta Imagenes
+17/05/2026 08:34:23  [INFO    ]  Procesando categoria 'Otros': 17 archivo(s)
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  desktop.ini  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  env  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  env (1)  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  env (10)  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  env (11)  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  env (12)  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  env (13)  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  env (2)  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  env (3)  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  env (4)  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  env (5)  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  env (6)  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  env (7)  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  env (8)  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  env (9)  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  evaluacionMonterrosa.pkt  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  localhost-expo20202420healthsync-wordpress-20240927-221701-97nvpk.wpress  ->  carpeta Otros
+17/05/2026 08:34:23  [INFO    ]  Procesando categoria 'PDFs': 47 archivo(s)
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  5683827 (1).pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  5683827.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  69ffe6c70b839_descargar_constancia_1261772513790 (1).pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  69ffe6c70b839_descargar_constancia_1261772513790 (2).pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  69ffe6c70b839_descargar_constancia_1261772513790 (3).pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  69ffe6c70b839_descargar_constancia_1261772513790.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  6a023dc15d1cf_antecedete_penal_2045112 (1).pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  6a023dc15d1cf_antecedete_penal_2045112.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  6feb.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  6° Lectura semana uno.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Actividad ciencias Febrero 6°.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Actividad mes Febrero 7°.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Actividad remedial 1A f (1).pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Actividad remedial 1A f.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Actividades 6°.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  actividades marzo  SEXTO.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Activité mensuel de février.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  App CRUD.docx.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  CamScanner 08-08-2024 16.50 (1).pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  CamScanner 08-08-2024 16.50 (2).pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  CamScanner 08-08-2024 16.50.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  certificado-56c72fb1-90f3-490b-805d-d798a5261790-3f464a70-01a9-4747-8c85-8218ac2f19cf.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Ciencias 28 de 35.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  COSTANCIA ANTECEDENTES PENALES APOSTILLADA.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  COTIDIANA 1 9.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  curri.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Defensa del 30 - HealthSync.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  descargar_constancia_1261772513790.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  document (1).pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  document (2).pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  document.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Documento Katia.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  ESCRITO SOLICITANDO REPROGRAMACION POR INCAPACIDAD DEL ISSS REF 75-197CF-25(10).pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  ESCRITO SOLICITANDO REPROGRAMACION POR INCAPACIDAD DEL ISSS REF 75-197CF-25.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  ESCRITO SOLICITANDO REPROGRAMACION POR INCAPACIDAD DEL ISSS.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  ESCRITO SOLICITANDO REPROGRAMACION POR INCAPACIDAD ISSS REF 76-PA197-25 (6).pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Ficha_Ingreso_24 .pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Lab3- P3- 3°- Métodos de conservación de alimentos.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  PF-CCNN-2°.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  rpt-incapacidad-1.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Rubrica - Defensa 51.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Rubrica .pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Sexto Grado.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  SOLICITANDO REPROGRAMACION REF 102 PG240CF 25 (1).pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  SOLICITANDO REPROGRAMACION REF 102 PG240CF 25.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  Subneteo mascara variable.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  UNIFORMES 2025.pdf  ->  carpeta PDFs
+17/05/2026 08:34:23  [INFO    ]  Procesando categoria 'Programas': 1 archivo(s)
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: Programas
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  xampp-windows-x64-8.0.30-0-VS16-installer.exe  ->  carpeta Programas
+17/05/2026 08:34:23  [INFO    ]  Procesando categoria 'Videos': 1 archivo(s)
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION] Se crearia la carpeta en el Escritorio: Videos
+17/05/2026 08:34:23  [INFO    ]    [SIMULACION]  como cuidar flores.mp4  ->  carpeta Videos
+17/05/2026 08:34:23  [INFO    ]  ============================================================
+17/05/2026 08:34:23  [INFO    ]  RESUMEN DE LA ORGANIZACION
+17/05/2026 08:34:23  [INFO    ]  ============================================================
+17/05/2026 08:34:23  [INFO    ]    Codigo           7 archivo(s)
+17/05/2026 08:34:23  [INFO    ]    Comprimidos      3 archivo(s)
+17/05/2026 08:34:23  [INFO    ]    Documentos       55 archivo(s)
+17/05/2026 08:34:23  [INFO    ]    Imagenes         4 archivo(s)
+17/05/2026 08:34:23  [INFO    ]    Otros            17 archivo(s)
+17/05/2026 08:34:23  [INFO    ]    PDFs             47 archivo(s)
+17/05/2026 08:34:23  [INFO    ]    Programas        1 archivo(s)
+17/05/2026 08:34:23  [INFO    ]    Videos           1 archivo(s)
+17/05/2026 08:34:23  [INFO    ]  ------------------------------------------------------------
+17/05/2026 08:34:23  [INFO    ]  Total movidos    : 135 archivo(s)
+17/05/2026 08:34:23  [INFO    ]  Errores          : 0
+17/05/2026 08:34:23  [INFO    ]  ============================================================
+17/05/2026 08:34:23  [INFO    ]  Organizacion simulada. Log guardado en: M:\PC\Escritorio\Organizador archivos\organizador.log
+17/05/2026 08:34:23  [INFO    ]  ============================================================
+17/05/2026 08:35:09  [INFO    ]  ============================================================
+17/05/2026 08:35:09  [INFO    ]  Inicio del organizador de Descargas
+17/05/2026 08:35:09  [INFO    ]  Modo            : EJECUCION REAL
+17/05/2026 08:35:09  [INFO    ]  Origen          : M:\PC\Descargas
+17/05/2026 08:35:09  [INFO    ]  Destino         : M:\PC\Escritorio
+17/05/2026 08:35:09  [INFO    ]  ============================================================
+17/05/2026 08:35:09  [INFO    ]  Archivos encontrados en Descargas: 135
+17/05/2026 08:35:09  [INFO    ]  ------------------------------------------------------------
+17/05/2026 08:35:09  [INFO    ]  Verificacion de categorias:
+17/05/2026 08:35:09  [INFO    ]    No se encontro ninguna extension para 'Audio', la carpeta NO se creara.
+17/05/2026 08:35:09  [INFO    ]    No se encontro ninguna extension para 'Fuentes', la carpeta NO se creara.
+17/05/2026 08:35:09  [INFO    ]  ------------------------------------------------------------
+17/05/2026 08:35:09  [INFO    ]  Procesando categoria 'Codigo': 7 archivo(s)
+17/05/2026 08:35:09  [INFO    ]    Carpeta creada en el Escritorio: Codigo
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  AppNavigator.js  ->  carpeta Codigo
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  AppNavigator_1.js  ->  carpeta Codigo
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  organizador_escritorio.py  ->  carpeta Codigo
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  ReporteConsolidadoController.js  ->  carpeta Codigo
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  ReportesController.js  ->  carpeta Codigo
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  ReportesController_1.js  ->  carpeta Codigo
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  ReportesPlanillaSemanalController.js  ->  carpeta Codigo
+17/05/2026 08:35:09  [INFO    ]  Procesando categoria 'Comprimidos': 3 archivo(s)
+17/05/2026 08:35:09  [INFO    ]    Carpeta creada en el Escritorio: Comprimidos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  all-in-one-wp-migration.6.77.zip  ->  carpeta Comprimidos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  extrae esta onda en mods.rar  ->  carpeta Comprimidos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  mods.rar  ->  carpeta Comprimidos
+17/05/2026 08:35:09  [INFO    ]  Procesando categoria 'Documentos': 55 archivo(s)
+17/05/2026 08:35:09  [INFO    ]    Carpeta creada en el Escritorio: Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  2A General cuarto  periodo(Informatica entregada).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  2A ITSI MODULO 2.5  Gestión de la seguridad informática entregado.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  2A ITSI MODULO 2.8  Proyecto(Entregada).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  2B General cuarto periodo  Informatica entregada ).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  4 Guía Aplicaciones de Análisis de Datos para la Toma de Decisiones.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  7feb.docx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  7th GRADE HOMEWORK FEBRUARY 2026-.docx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Actas_de_Notas_2o _ITSI_Seccion_A_2023.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  ASISTENCIA  2do.TECNICOS 2025.xls  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  BOLETA 2DO GENERAL.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Boletas de Notas_2-A ITSI    2024 (1).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Boletas de Notas_2-A ITSI    2024.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  calendario adscritos 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  CONDUCTA DE 2B GENERAL 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  CUADROS CON FORMULA 2º GRAL 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  curri.docx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Educación Cristiana II ciclo.docx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  ESCRITO SOLICITANDO REPROGRAMACION POR INCAPACIDAD DEL ISSS REF 75-197CF-25(8).docx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  FEBRERO 7° I.docx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  FEBRERO 7°.docx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  HORARIO   POR DOCENTE 2026-3.docx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  INCAPACIDAD 2026 (1).docx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  INCAPACIDAD 2026.docx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  IV PERIODO 29_10_2025 _Notas 2 años  Halitacion Laboral Astrid Escamilla (3).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  IV PERIODO_ NOVIEMBRE_Nota de conducta de 2 C General.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  LISTADOS MATRICULA 3o. 2025 (1).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  LISTADOS MATRICULA 3o. 2025 (2).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  LISTADOS MATRICULA 3o. 2025 (3).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  LISTADOS MATRICULA 3o. 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  logo colegio pablo de tarso.docx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Normalización.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Nota de conducta de 2 C General (1).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Nota de conducta de 2 C General (2).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Nota de conducta de 2 C General (3).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Nota de conducta de 2 C General (4).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Nota de conducta de 2 C General (5).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Nota de conducta de 2 C General (6).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Nota de conducta de 2 C General (7).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Nota de conducta de 2 C General.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Notas 2 aÃ±os Halitacion Laboral Edwin Cruz (1).xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Notas 2 aÃ±os Halitacion Laboral Edwin Cruz.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  package HealthSync.healthsync steps.txt  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Presentación VALERIA (1).pptx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Presentación VALERIA (2).pptx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Presentación VALERIA (3).pptx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Presentación VALERIA (4).pptx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Presentación VALERIA.pptx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  RO_Per2_3.°año_BeatrizB_CésarO-GUÍA DIDÁCTICA 1.docx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  SERVICIO SOCIAL ESTUDIANTIL.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  servicioSocial.csv  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Sexto Grado HOMEWORK FORMAT.docx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Sociales 6°.docx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  UNIFORMES 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  UNIFORMES COMPLETOS 2025.xlsx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  VALERIA ALESSANDRA MONTERROSA JORGE.docx  ->  carpeta Documentos
+17/05/2026 08:35:09  [INFO    ]  Procesando categoria 'Imagenes': 4 archivo(s)
+17/05/2026 08:35:09  [INFO    ]    Carpeta creada en el Escritorio: Imagenes
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  categoriaFN.jpg  ->  carpeta Imagenes
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  materialTA.jpg  ->  carpeta Imagenes
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  productoFA.jpg  ->  carpeta Imagenes
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  xd.jpg  ->  carpeta Imagenes
+17/05/2026 08:35:09  [INFO    ]  Procesando categoria 'Otros': 17 archivo(s)
+17/05/2026 08:35:09  [INFO    ]    Carpeta creada en el Escritorio: Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  desktop.ini  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  env  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  env (1)  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  env (10)  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  env (11)  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  env (12)  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  env (13)  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  env (2)  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  env (3)  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  env (4)  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  env (5)  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  env (6)  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  env (7)  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  env (8)  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  env (9)  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  evaluacionMonterrosa.pkt  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  localhost-expo20202420healthsync-wordpress-20240927-221701-97nvpk.wpress  ->  carpeta Otros
+17/05/2026 08:35:09  [INFO    ]  Procesando categoria 'PDFs': 47 archivo(s)
+17/05/2026 08:35:09  [INFO    ]    Carpeta creada en el Escritorio: PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  5683827 (1).pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  5683827.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  69ffe6c70b839_descargar_constancia_1261772513790 (1).pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  69ffe6c70b839_descargar_constancia_1261772513790 (2).pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  69ffe6c70b839_descargar_constancia_1261772513790 (3).pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  69ffe6c70b839_descargar_constancia_1261772513790.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  6a023dc15d1cf_antecedete_penal_2045112 (1).pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  6a023dc15d1cf_antecedete_penal_2045112.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  6feb.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  6° Lectura semana uno.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Actividad ciencias Febrero 6°.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Actividad mes Febrero 7°.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Actividad remedial 1A f (1).pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Actividad remedial 1A f.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Actividades 6°.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  actividades marzo  SEXTO.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Activité mensuel de février.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  App CRUD.docx.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  CamScanner 08-08-2024 16.50 (1).pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  CamScanner 08-08-2024 16.50 (2).pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  CamScanner 08-08-2024 16.50.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  certificado-56c72fb1-90f3-490b-805d-d798a5261790-3f464a70-01a9-4747-8c85-8218ac2f19cf.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Ciencias 28 de 35.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  COSTANCIA ANTECEDENTES PENALES APOSTILLADA.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  COTIDIANA 1 9.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  curri.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Defensa del 30 - HealthSync.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  descargar_constancia_1261772513790.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  document (1).pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  document (2).pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  document.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Documento Katia.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  ESCRITO SOLICITANDO REPROGRAMACION POR INCAPACIDAD DEL ISSS REF 75-197CF-25(10).pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  ESCRITO SOLICITANDO REPROGRAMACION POR INCAPACIDAD DEL ISSS REF 75-197CF-25.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  ESCRITO SOLICITANDO REPROGRAMACION POR INCAPACIDAD DEL ISSS.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  ESCRITO SOLICITANDO REPROGRAMACION POR INCAPACIDAD ISSS REF 76-PA197-25 (6).pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Ficha_Ingreso_24 .pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Lab3- P3- 3°- Métodos de conservación de alimentos.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  PF-CCNN-2°.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  rpt-incapacidad-1.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Rubrica - Defensa 51.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Rubrica .pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Sexto Grado.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  SOLICITANDO REPROGRAMACION REF 102 PG240CF 25 (1).pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  SOLICITANDO REPROGRAMACION REF 102 PG240CF 25.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  Subneteo mascara variable.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  UNIFORMES 2025.pdf  ->  carpeta PDFs
+17/05/2026 08:35:09  [INFO    ]  Procesando categoria 'Programas': 1 archivo(s)
+17/05/2026 08:35:09  [INFO    ]    Carpeta creada en el Escritorio: Programas
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  xampp-windows-x64-8.0.30-0-VS16-installer.exe  ->  carpeta Programas
+17/05/2026 08:35:09  [INFO    ]  Procesando categoria 'Videos': 1 archivo(s)
+17/05/2026 08:35:09  [INFO    ]    Carpeta creada en el Escritorio: Videos
+17/05/2026 08:35:09  [INFO    ]    [MOVIENDO  ]  como cuidar flores.mp4  ->  carpeta Videos
+17/05/2026 08:35:09  [INFO    ]  ============================================================
+17/05/2026 08:35:09  [INFO    ]  RESUMEN DE LA ORGANIZACION
+17/05/2026 08:35:09  [INFO    ]  ============================================================
+17/05/2026 08:35:09  [INFO    ]    Codigo           7 archivo(s)
+17/05/2026 08:35:09  [INFO    ]    Comprimidos      3 archivo(s)
+17/05/2026 08:35:09  [INFO    ]    Documentos       55 archivo(s)
+17/05/2026 08:35:09  [INFO    ]    Imagenes         4 archivo(s)
+17/05/2026 08:35:09  [INFO    ]    Otros            17 archivo(s)
+17/05/2026 08:35:09  [INFO    ]    PDFs             47 archivo(s)
+17/05/2026 08:35:09  [INFO    ]    Programas        1 archivo(s)
+17/05/2026 08:35:09  [INFO    ]    Videos           1 archivo(s)
+17/05/2026 08:35:09  [INFO    ]  ------------------------------------------------------------
+17/05/2026 08:35:09  [INFO    ]  Total movidos    : 135 archivo(s)
+17/05/2026 08:35:09  [INFO    ]  Errores          : 0
+17/05/2026 08:35:09  [INFO    ]  ============================================================
+17/05/2026 08:35:09  [INFO    ]  Organizacion completada. Log guardado en: M:\PC\Escritorio\Organizador archivos\organizador.log
+17/05/2026 08:35:09  [INFO    ]  ============================================================
